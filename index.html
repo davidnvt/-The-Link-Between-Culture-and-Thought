@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>IELTS Reading: The Link Between Culture and Thought | Nguyễn Văn Thắng</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-body: #f0f4fa;
+            --text-primary: #1a2c3e;
+            --accent: #2c6e5c;
+            --accent-light: #e0f0ea;
+            --border-light: #e9edf2;
+            --quiz-bg: #ffffff;
+            --card-shadow: 0 8px 20px rgba(0,0,0,0.04);
+        }
+        body { font-family: 'Inter', sans-serif; background: #eef2f9; height: 100vh; overflow: hidden; font-size: 0.8rem; color: #1e2f3c; }
+        .dashboard { display: flex; height: 100%; width: 100%; }
+        .reading-section { width: 50%; background: #fff; overflow-y: auto; padding: 1.6rem 1.8rem; border-right: 1px solid var(--border-light); box-shadow: 2px 0 12px rgba(0,0,0,0.02); }
+        .quiz-section { width: 50%; background: #f8fafd; overflow-y: auto; padding: 1.6rem 1.5rem; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+        h1 { font-family: 'Merriweather', serif; font-size: 1.5rem; font-weight: 700; background: linear-gradient(135deg, #1f3b4c, #2c5a6e); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 0.4rem; letter-spacing: -0.2px; }
+        .brand-link { display: inline-flex; align-items: center; gap: 8px; background: #f1f5f9; padding: 5px 14px; border-radius: 60px; font-weight: 500; font-size: 0.7rem; color: #1e5f7a; text-decoration: none; transition: 0.2s; margin-bottom: 1rem; }
+        .brand-group { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 0.3rem 0 0.8rem; }
+        .badge-passage { background: #eef2fa; padding: 5px 12px; border-radius: 60px; font-size: 0.65rem; font-weight: 500; color: #2c5a6e; }
+        p { font-family: 'Merriweather', serif; font-size: 0.75rem; line-height: 1.65; margin-bottom: 0.9rem; text-align: justify; }
+        .section-letter { font-weight: 800; font-family: 'Inter', sans-serif; color: #2c6e5c; background: #eaf8f2; display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.7rem; margin-right: 8px; }
+        .quiz-card { background: var(--quiz-bg); border-radius: 22px; margin-bottom: 24px; padding: 1.1rem 1.3rem; box-shadow: var(--card-shadow); border: 1px solid #eef2f8; }
+        .section-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.8rem; color: #1f3e48; border-left: 4px solid var(--accent); padding-left: 10px; }
+        .matching-table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; font-size: 0.7rem; }
+        .matching-table th, .matching-table td { border: 1px solid #e2e9f0; padding: 8px 4px; text-align: center; vertical-align: middle; }
+        .matching-table th:first-child, .matching-table td:first-child { text-align: left; background: #fefaf0; font-weight: 600; }
+        .matching-table th { background: #f1f5f9; font-weight: 700; font-size: 0.7rem; }
+        .radio-cell input { width: 16px; height: 16px; cursor: pointer; accent-color: var(--accent); margin: 0; }
+        .people-match-item { display: flex; align-items: flex-start; margin-bottom: 14px; gap: 10px; flex-wrap: wrap; }
+        .people-statement { flex: 3; font-size: 0.75rem; background: #faf9fe; padding: 6px 12px; border-radius: 18px; line-height: 1.4; }
+        .people-select { width: 80px; padding: 6px 8px; border-radius: 40px; border: 1px solid #cbd5e1; background: white; font-size: 0.7rem; font-weight: 500; cursor: pointer; text-align: center; }
+        .comp-input { display: inline-block; width: 130px; margin: 0 4px; vertical-align: middle; }
+        .comp-input input { width: 100%; padding: 5px 8px; font-size: 0.7rem; border-radius: 40px; border: 1.5px solid #d0dae5; text-align: center; background: white; font-weight: 500; }
+        .btn-submit { background: var(--accent); color: white; border: none; padding: 10px 18px; border-radius: 44px; font-weight: 700; font-size: 0.75rem; cursor: pointer; width: 100%; transition: 0.2s; margin-top: 12px; box-shadow: 0 2px 6px rgba(44,156,110,0.2); }
+        .btn-submit:hover { background: #1e5a48; transform: scale(0.98); }
+        .score-area { background: linear-gradient(105deg, #1f3e48, #17323b); border-radius: 40px; padding: 10px 18px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; color: white; font-weight: 600; font-size: 0.8rem; }
+        .reset-quiz { background: rgba(255,255,245,0.2); border: none; color: white; border-radius: 40px; padding: 5px 14px; cursor: pointer; font-size: 0.7rem; transition: 0.2s; }
+        .reset-quiz:hover { background: rgba(255,255,245,0.35); }
+        .explanation-box { background: #eef2f9; border-radius: 16px; padding: 10px 14px; font-size: 0.7rem; margin-top: 10px; border-left: 4px solid var(--accent); display: none; line-height: 1.45; }
+        .explanation-box.show { display: block; }
+        .word-detail { background: #fff2df; border-radius: 12px; padding: 5px 10px; margin-top: 6px; font-size: 0.65rem; }
+        hr { margin: 14px 0; border-color: #e2e9f0; }
+        .sentence-item { margin-bottom: 1rem; line-height: 1.55; font-size: 0.74rem; }
+        .researcher-note { background: #fef7e0; padding: 8px 12px; border-radius: 16px; margin-bottom: 14px; font-size: 0.7rem; }
+        @media (max-width: 950px) { body { overflow: auto; height: auto; } .dashboard { flex-direction: column; } .reading-section, .quiz-section { width: 100%; height: auto; border-right: none; } }
+        /* remove any bold from passage, keep normal text */
+        .reading-section p, .reading-section .section-letter { font-weight: normal; }
+        .reading-section .section-letter { font-weight: 800; } /* keep letter style but not bold text inside */
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <!-- LEFT: READING PASSAGE (no bold/highlight, only plain text) -->
+    <div class="reading-section">
+        <div>
+            <h1><i class="fas fa-globe-asia"></i> The Link Between Culture and Thought<br><span style="font-size:0.75rem; font-style:italic;">Cognitive styles across East and West</span></h1>
+            <div class="brand-group">
+                <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fab fa-facebook"></i> Nguyễn Văn Thắng - Academic Reading</a>
+                <span class="badge-passage"><i class="fas fa-paragraph"></i> 6 paragraphs (A–F)</span>
+            </div>
+        </div>
+
+        <!-- PASSAGE TEXT - all bold removed, only plain text with section letters -->
+        <p><span class="section-letter">A.</span> For more than a century, Western philosophers and psychologists have based their discussions of thought patterns on one basic principle: that the same processes underlie all human thought, whether in the mountains of Tibet or the grasslands of Africa. Cultural differences might dictate what people thought about. Teenage boys in remote areas of Africa, for example, might discuss cows with the same passion that New York teenagers reserved for sports cars. But the strategies people adopted in processing information and making sense of the world around them were, Western scholars assumed, the same for everyone.</p>
+
+        <p><span class="section-letter">B.</span> However, recent work by a social psychologist at the University of Michigan is turning this long-held view of mental functioning upside down. In a series of studies comparing European Americans (representing 'Westerners') to East Asians (representing 'Easterners'), Dr Richard Nisbett and his colleagues have found that people who grow up in different cultures do not just think about different things: they think differently. Actually, researchers were not the first psychologists to see evidence that thought may be embedded in cultural assumptions. For example, Soviet psychologists of the 1930s posed logical problems to Uzbek peasants, arguing that their thought habits were influenced by pragmatic circumstances. But University of Michigan work has been of interest in academic circles because it tries to define and elaborate on cultural differences through a series of tightly controlled laboratory experiments. In the broadest sense, the Michigan studies carried out in the United States, Japan, China, and Korea – document a basic contrast between East and West, and in doing so they raise questions about the assumptions of cognitive psychology that have been made for the past half a century.</p>
+
+        <p><span class="section-letter">C.</span> In one study, for example, by Dr. Nisbett and Takahiko Masuda, a graduate student at Michigan, students from Japan and the United States were shown an animated underwater scene, in which one larger "focal" fish swam among smaller fishes and other aquatic life. Asked to describe what they saw, the Japanese subjects were much more likely to begin by setting the scene, saying for example, "There was a lake or pond" or "The bottom was rocky," or "The water was green." Americans, in contrast, tended to begin their descriptions with the largest fish, making statements like "There was what looked like a trout swimming to the right." Overall, Japanese subjects in the study made 70 percent more statements about aspects of the background environment than Americans, and twice as many statements about the relationships between animate and inanimate objects. A Japanese subject might note, for example, that "The big fish swam past the gray seaweed." And the greater attention paid by East Asians to context and relationship was more than just superficial, the researchers found. Shown the same larger fish swimming against a different, novel background, Japanese participants had more difficulty recognizing it than Americans. This indicated that their perception of the Japanese was closely dependent upon what they saw in the background.</p>
+
+        <p><span class="section-letter">D.</span> In another study, Dr Nisbett and Dr Incheol Choi found that Easterners were more likely than Westerners to appreciate both sides of an argument. The researchers presented groups of Koreans and Americans with very convincing arguments in support of a particular position. Both the Koreans and the Americans at first expressed strong support for that position. However, when the groups were presented with arguments opposing the initial position, the Korean subjects generally modified and decreased their support for that position, while the Americans actually increased their original support.</p>
+
+        <p><span class="section-letter">E.</span> In yet another study, again focusing on Americans and Koreans, Dr Nisbett and Dr Ara Norenzayan found indications that when logic and experiential knowledge are in conflict, Westerners are more likely than Easterners to stick to the rules of formal logic. For example, presented with a logical sequence like, "All animals with fur hibernate. Rabbits have fur. Therefore, rabbits hibernate." The Americans were more likely to accept the validity of the series of statements. They assumed the conclusion must be true because of the logical structure of the arguments. The Korean subjects, by contrast, more frequently judged the argument as invalid based on their own understanding that it was not actually true -- not all animals with fur do in fact hibernate.</p>
+
+        <p><span class="section-letter">F.</span> While the cultural disparities traced in the researchers' work are substantial, their origins are much less clear. Historical evidence suggests that a divide between Eastern and Occidental thinking has existed at least since ancient times. How much of this East-West difference is a result of differing social and religious practices, different languages or even different geography is anyone's guess. But both styles, Dr. Nisbett said, have advantages, and both have limitations. And neither approach is written into the genes: many Asian-Americans, born in the United States, are indistinguishable in their modes of thought from European-Americans. According to Dr. Alan Fiske, "In my field we discuss the way these different groups talk and interact. But these descriptions are qualitative in nature rather than being controlled as an experiment would be, so Dr. Nisbett's research is a valuable complement to our work." Yet not everyone agrees that all Dr. Nisbett's findings reflect fundamental differences in psychological process. Psychologist Dr. Patricia Cheng finds some of the findings matched some of her personal experiences. But she says, "I think that some differences – the Asian tolerance for contradiction, for example – are purely social." Still, to the extent that the studies reflect real differences in thinking and perception, psychologists may have to radically revise their ideas about what is universal and what is not, and to develop new models of mental process that take cultural influences into account.</p>
+    </div>
+
+    <!-- RIGHT: QUIZ SECTION (IELTS tasks 14-26) -->
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-chart-line"></i> IELTS Reading Score</span>
+            <span id="scoreDisplay">0 / 13</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div id="quiz-container">
+            <!-- QUESTIONS 14-18: Matching paragraph to information -->
+            <div class="quiz-card">
+                <div class="section-title">📌 Questions 14–18</div>
+                <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+                    Reading Passage has six paragraphs, <strong>A–F</strong>. Which paragraph contains the following information?<br>
+                    Write the correct letter, <strong>A–F</strong>, in boxes 14-18. <strong>NB</strong> You may use any letter more than once.
+                </div>
+                <table class="matching-table" id="matchingTable14_18">
+                    <thead><tr><th>Question</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>14.</strong> the point during an experiment when all subjects agreed with a particular point of view</td>
+                            <td class="radio-cell"><input type="radio" name="q14" value="A"></td><td class="radio-cell"><input type="radio" name="q14" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q14" value="C"></td><td class="radio-cell"><input type="radio" name="q14" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q14" value="E"></td><td class="radio-cell"><input type="radio" name="q14" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-14" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>15.</strong> a reference to study on potential effect of a rural life on people's reasoning</td>
+                            <td class="radio-cell"><input type="radio" name="q15" value="A"></td><td class="radio-cell"><input type="radio" name="q15" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q15" value="C"></td><td class="radio-cell"><input type="radio" name="q15" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q15" value="E"></td><td class="radio-cell"><input type="radio" name="q15" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-15" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>16.</strong> a description of how different cultures might view the same scene</td>
+                            <td class="radio-cell"><input type="radio" name="q16" value="A"></td><td class="radio-cell"><input type="radio" name="q16" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q16" value="C"></td><td class="radio-cell"><input type="radio" name="q16" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q16" value="E"></td><td class="radio-cell"><input type="radio" name="q16" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-16" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>17.</strong> examples of what young people think about in widely different geographical contexts</td>
+                            <td class="radio-cell"><input type="radio" name="q17" value="A"></td><td class="radio-cell"><input type="radio" name="q17" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q17" value="C"></td><td class="radio-cell"><input type="radio" name="q17" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q17" value="E"></td><td class="radio-cell"><input type="radio" name="q17" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-17" class="explanation-box"></div></td></tr>
+                        <tr><td><strong>18.</strong> an illustration of people's different reactions to a change in viewpoint</td>
+                            <td class="radio-cell"><input type="radio" name="q18" value="A"></td><td class="radio-cell"><input type="radio" name="q18" value="B"></td>
+                            <td class="radio-cell"><input type="radio" name="q18" value="C"></td><td class="radio-cell"><input type="radio" name="q18" value="D"></td>
+                            <td class="radio-cell"><input type="radio" name="q18" value="E"></td><td class="radio-cell"><input type="radio" name="q18" value="F"></td>
+                        </tr>
+                        <tr><td colspan="7"><div id="exp-18" class="explanation-box"></div></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Questions 19-22: Matching researchers (only letters A, B, C in select) -->
+            <div class="quiz-card">
+                <div class="section-title">👥 Questions 19–22</div>
+                <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+                    Look at the following statements and the list of researchers below.<br>
+                    Match each statement with the correct researcher, <strong>A, B, or C</strong>.<br>
+                    Write the correct letter in boxes 19-22.<br><br>
+                    <strong>List of Researchers</strong><br>
+                    A — Takahiko Masuda and Dr. Nisbett &nbsp;&nbsp; B — Incheol Choi and Dr. Nisbett &nbsp;&nbsp; C — Ara Norenzayan and Dr. Nisbett<br>
+                    <em>NB You may use any letter more than once.</em>
+                </div>
+                <div id="researchers-matching">
+                    <div class="people-match-item"><div class="people-statement"><strong>19.</strong> Westerners tend to adhere to their beliefs even when they are presented with contradictory evidence.</div>
+                    <select class="people-select" data-q="19"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option></select></div>
+                    <div id="exp-19" class="explanation-box"></div>
+
+                    <div class="people-match-item"><div class="people-statement"><strong>20.</strong> Visual images can be used to reveal differences in people's thought processes.</div>
+                    <select class="people-select" data-q="20"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option></select></div>
+                    <div id="exp-20" class="explanation-box"></div>
+
+                    <div class="people-match-item"><div class="people-statement"><strong>21.</strong> Easterners are likely to reject a well-reasoned argument that they know to be false.</div>
+                    <select class="people-select" data-q="21"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option></select></div>
+                    <div id="exp-21" class="explanation-box"></div>
+
+                    <div class="people-match-item"><div class="people-statement"><strong>22.</strong> Easterners may find it hard to identify a familiar object in new circumstances.</div>
+                    <select class="people-select" data-q="22"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option></select></div>
+                    <div id="exp-22" class="explanation-box"></div>
+                </div>
+            </div>
+
+            <!-- Questions 23-26: Sentence completion (ONE WORD ONLY) -->
+            <div class="quiz-card">
+                <div class="section-title">📝 Questions 23–26</div>
+                <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:12px; font-size:0.7rem;">
+                    Complete the sentences below. Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.
+                </div>
+                <div class="sentence-item"><strong>23.</strong> Dr. Nisbett does not believe that <span class="comp-input"><input type="text" id="inp-23" placeholder="word"></span> control the differences between Oriental and Occidental thinking.</div>
+                <div class="sentence-item"><strong>24.</strong> Dr. Fiske says that Dr. Nisbett's work is valuable because it consists of experiments and therefore is not <span class="comp-input"><input type="text" id="inp-24" placeholder="word"></span>.</div>
+                <div class="sentence-item"><strong>25.</strong> Dr. Cheng's own <span class="comp-input"><input type="text" id="inp-25" placeholder="word"></span> has led her to support some of Dr. Nisbett's ideas.</div>
+                <div class="sentence-item"><strong>26.</strong> Dr. Cheng believes that there is a clear <span class="comp-input"><input type="text" id="inp-26" placeholder="word"></span> explanation for the fact that contradictions are accepted more readily in Eastern cultures.</div>
+                <div id="exp-summary" class="explanation-box"></div>
+            </div>
+
+            <button id="submitBtn" class="btn-submit">✅ Check Answers & Show Explanations</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // CORRECT ANSWERS based on passage
+    const CORRECT = {
+        q14: "D", q15: "B", q16: "C", q17: "A", q18: "D",
+        q19: "B", q20: "A", q21: "C", q22: "A",
+        q23: "genes", q24: "qualitative", q25: "experiences", q26: "social"
+    };
+
+    let submitted = false;
+
+    function getRadioValue(name) {
+        let radio = document.querySelector(`input[name="${name}"]:checked`);
+        return radio ? radio.value : "";
+    }
+
+    function collectAnswers() {
+        return {
+            q14: getRadioValue("q14"), q15: getRadioValue("q15"), q16: getRadioValue("q16"), q17: getRadioValue("q17"), q18: getRadioValue("q18"),
+            q19: document.querySelector(`.people-select[data-q="19"]`)?.value || "",
+            q20: document.querySelector(`.people-select[data-q="20"]`)?.value || "",
+            q21: document.querySelector(`.people-select[data-q="21"]`)?.value || "",
+            q22: document.querySelector(`.people-select[data-q="22"]`)?.value || "",
+            q23: document.getElementById("inp-23")?.value.trim().toLowerCase() || "",
+            q24: document.getElementById("inp-24")?.value.trim().toLowerCase() || "",
+            q25: document.getElementById("inp-25")?.value.trim().toLowerCase() || "",
+            q26: document.getElementById("inp-26")?.value.trim().toLowerCase() || ""
+        };
+    }
+
+    function getExplanation(questionId, userAns, correctAns) {
+        const explanations = {
+            14: "Paragraph D: 'Both the Koreans and the Americans at first expressed strong support for that position.' – This shows the exact moment when all subjects initially agreed before opposing arguments were introduced.",
+            15: "Paragraph B: reference to Soviet psychologists who posed logical problems to Uzbek peasants, highlighting how rural/pragmatic life could influence reasoning habits.",
+            16: "Paragraph C: describes the underwater scene experiment where Japanese focused on background/context, while Americans focused on the main fish—directly showing how cultures view the same scene differently.",
+            17: "Paragraph A: teenage boys in rural Africa discuss cows; New York teenagers discuss sports cars — examples of different geographic contexts and interests.",
+            18: "Paragraph D: after hearing counter-arguments, Koreans reduced support while Americans increased original support — a clear illustration of differing reactions to a viewpoint change.",
+            19: "Study by Incheol Choi & Nisbett (paragraph D): Westerners (Americans) actually increased their original support when faced with contradictory evidence → matches statement.",
+            20: "Masuda & Nisbett’s underwater visual experiment (paragraph C) used animated scenes to reveal cultural differences in perception → visual images reveal thought.",
+            21: "Norenzayan & Nisbett (paragraph E): Koreans rejected the logical syllogism because they knew the factual premise false → Easterners reject well-reasoned but false arguments.",
+            22: "Masuda & Nisbett (paragraph C): Japanese had difficulty recognizing the same fish when background changed → Easterners struggle to identify familiar object in new context.",
+            23: "Paragraph F: 'neither approach is written into the genes' → Dr. Nisbett does NOT believe genes control the differences.",
+            24: "Paragraph F: Dr. Fiske says descriptions are 'qualitative in nature' but Nisbett’s experiments are controlled → therefore his work is NOT qualitative.",
+            25: "Paragraph F: 'Dr. Patricia Cheng finds some of the findings matched some of her personal experiences' → her own experiences.",
+            26: "Paragraph F: Dr. Cheng calls Asian tolerance for contradiction 'purely social' → clear social explanation."
+        };
+        let status = (userAns === correctAns) ? "✅ Correct" : "❌ Incorrect";
+        if (questionId >= 23 && questionId <= 26) {
+            return `<strong>${status}</strong><br>Your answer: "${userAns || 'blank'}" | Correct: "${correctAns}"<br><br><strong>📖 Explanation:</strong> ${explanations[questionId]}`;
+        }
+        if (questionId >= 19 && questionId <= 22) {
+            let nameMap = {A:"Masuda & Nisbett", B:"Choi & Nisbett", C:"Norenzayan & Nisbett"};
+            let correctName = nameMap[correctAns] || correctAns;
+            return `<strong>${status}</strong><br>Your choice: ${userAns || "none"} (${nameMap[userAns] || ''}) | Correct: ${correctAns} (${correctName})<br><br>${explanations[questionId]}`;
+        }
+        return `<strong>${status}</strong><br>Your answer: ${userAns || "none"} | Correct: ${correctAns}<br><br>${explanations[questionId]}`;
+    }
+
+    function evaluateQuiz() {
+        if (submitted) return;
+        const user = collectAnswers();
+        let totalScore = 0;
+
+        // questions 14-18
+        for (let i = 14; i <= 18; i++) {
+            let q = `q${i}`;
+            let correct = CORRECT[q];
+            let userAns = user[q];
+            let isCorrect = (userAns === correct);
+            if (isCorrect) totalScore++;
+            let expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) {
+                expDiv.innerHTML = getExplanation(i, userAns, correct);
+                expDiv.classList.add("show");
+            }
+        }
+
+        // people matching 19-22
+        for (let i = 19; i <= 22; i++) {
+            let q = `q${i}`;
+            let correct = CORRECT[q];
+            let userAns = user[q];
+            let isCorrect = (userAns === correct);
+            if (isCorrect) totalScore++;
+            let expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) {
+                expDiv.innerHTML = getExplanation(i, userAns, correct);
+                expDiv.classList.add("show");
+            }
+        }
+
+        // sentence completion 23-26
+        let compHtml = `<strong>📋 Sentence completion (23–26) results:</strong><br>`;
+        for (let i = 23; i <= 26; i++) {
+            let q = `q${i}`;
+            let correct = CORRECT[q];
+            let userAns = user[q];
+            let isCorrect = (userAns === correct);
+            if (isCorrect) totalScore++;
+            compHtml += `<p><strong>${i}.</strong> Your: "${userAns || 'blank'}" → ${isCorrect ? '✓ Correct' : '✗ Wrong (correct: '+correct+')'}</p>`;
+            if (i===23) compHtml += `<div class="word-detail"><strong>📖 'genes'</strong> — Paragraph F: 'neither approach is written into the genes' → not genetic control.</div>`;
+            if (i===24) compHtml += `<div class="word-detail"><strong>📖 'qualitative'</strong> — Paragraph F: Dr. Fiske contrasts qualitative descriptions with controlled experiments.</div>`;
+            if (i===25) compHtml += `<div class="word-detail"><strong>📖 'experiences'</strong> — Paragraph F: 'matched some of her personal experiences'.</div>`;
+            if (i===26) compHtml += `<div class="word-detail"><strong>📖 'social'</strong> — Paragraph F: 'purely social' explanation for tolerance of contradiction.</div>`;
+        }
+        const summaryExp = document.getElementById("exp-summary");
+        if (summaryExp) {
+            summaryExp.innerHTML = compHtml;
+            summaryExp.classList.add("show");
+        }
+
+        document.getElementById("scoreDisplay").innerText = `${totalScore} / 13`;
+        // disable interactive elements after submission
+        document.querySelectorAll('input[type="radio"], input[type="text"], select, .btn-submit').forEach(el => {
+            if (el.id !== "resetQuizBtn") el.disabled = true;
+        });
+        submitted = true;
+    }
+
+    function resetQuiz() {
+        submitted = false;
+        // reset radios 14-18
+        for (let i = 14; i <= 18; i++) {
+            let radios = document.querySelectorAll(`input[name="q${i}"]`);
+            radios.forEach(r => r.checked = false);
+            let expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) expDiv.classList.remove("show");
+        }
+        // reset text inputs 23-26
+        for (let i = 23; i <= 26; i++) {
+            let inp = document.getElementById(`inp-${i}`);
+            if (inp) inp.value = "";
+        }
+        // reset people selects 19-22
+        for (let i = 19; i <= 22; i++) {
+            let sel = document.querySelector(`.people-select[data-q="${i}"]`);
+            if (sel) sel.value = "";
+            let expDiv = document.getElementById(`exp-${i}`);
+            if (expDiv) expDiv.classList.remove("show");
+        }
+        let summaryExp = document.getElementById("exp-summary");
+        if (summaryExp) summaryExp.classList.remove("show");
+        // enable all interactive
+        document.querySelectorAll('input[type="radio"], input[type="text"], select').forEach(el => { el.disabled = false; });
+        let submitBtn = document.getElementById("submitBtn");
+        if (submitBtn) submitBtn.disabled = false;
+        document.getElementById("scoreDisplay").innerText = "0 / 13";
+    }
+
+    document.getElementById("submitBtn")?.addEventListener("click", evaluateQuiz);
+    document.getElementById("resetQuizBtn")?.addEventListener("click", resetQuiz);
+</script>
+</body>
+</html>
